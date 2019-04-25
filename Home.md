@@ -9,25 +9,25 @@ The following should be returned as Json (field names are in bold) :
 
 An array of **products**. Each element should contain:
 
-**productId** <String>
+**productId** `<String>`
 
-**title** <String>
+**title** `<String>`
 
 An array of **colorSwatches**. Each element should contain:
 
-**color** <String>
+**color** `<String>`
 
-**rgbColor** <String>which is an RGB representation of the basicColor in a six digit hexadecimal format, e.g. &quot;F0A1C2&quot;.
+**rgbColor** `<String>` which is an RGB representation of the basicColor in a six digit hexadecimal format, e.g. &quot;F0A1C2&quot;.
 
-**skuid** <String>
+**skuid** `<String>`
 
-**nowPrice** <String> which is the price.now represented as a string, including the currency, e.g. &quot;£1.75&quot;. For values that are integer, if they are less £10 return a decimal price, otherwise show an integer price, e.g. &quot;£2.00&quot; or  &quot;£10&quot;.
+**nowPrice** `<String>` which is the price.now represented as a string, including the currency, "£1.75";. For values that are integer, if they are less £10 return a decimal price, otherwise show an integer price, e.g. "£2.00" or "£10".
 
 **priceLabel** <String>. An optional query parm called labelType can be set to any of:
 
-1. ShowWasNow - in which case return a string saying &quot;Was £x.xx, now £y.yyy&quot;.
-2. ShowWasThenNow - in which case return a string saying &quot;Was £x.xx, then £y.yy, now £z.zzz&quot;. If the original price.then2 is not empty use that for the &quot;then&quot; price otherwise use the then1 price. If the then1 price is also empty then don&#39;t show the &quot;then&quot; price.
-3. ShowPercDscount  - in which case return &quot;x% off - now £y.yy&quot;.
+1. ShowWasNow - in which case return a string saying "Was £x.xx, now £y.yyy".
+2. ShowWasThenNow - in which case return a string saying "Was £x.xx, then £y.yy, now £z.zzz". If the original price.then2 is not empty use that for the &quot;then&quot; price otherwise use the then1 price. If the then1 price is also empty then don't show the 'then' price.
+3. ShowPercDscount  - in which case return "x% off - now £y.yy".
 
 If the query parm is not set default to use ShowWasNow format.
 
