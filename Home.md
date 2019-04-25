@@ -9,21 +9,21 @@ The following should be returned as Json (field names are in bold) :
 
 An array of **products**. Each element should contain:
 
-**productId** \&lt;String\&gt;
+**productId** <String>
 
-**title** \&lt;String\&gt;
+**title** <String>
 
 An array of **colorSwatches**. Each element should contain:
 
-**color** \&lt;String\&gt;
+**color** <String>
 
-**rgbColor** \&lt;String\&gt;which is an RGB representation of the basicColor in a six digit hexadecimal format, e.g. &quot;F0A1C2&quot;.
+**rgbColor** <String>which is an RGB representation of the basicColor in a six digit hexadecimal format, e.g. &quot;F0A1C2&quot;.
 
-**skuid** \&lt;String\&gt;
+**skuid** <String>
 
-**nowPrice** \&lt;String\&gt; which is the price.now represented as a string, including the currency, e.g. &quot;£1.75&quot;. For values that are integer, if they are less £10 return a decimal price, otherwise show an integer price, e.g. &quot;£2.00&quot; or  &quot;£10&quot;.
+**nowPrice** <String> which is the price.now represented as a string, including the currency, e.g. &quot;£1.75&quot;. For values that are integer, if they are less £10 return a decimal price, otherwise show an integer price, e.g. &quot;£2.00&quot; or  &quot;£10&quot;.
 
-**priceLabel** \&lt;String\&gt;. An optional query parm called labelType can be set to any of:
+**priceLabel** <String>. An optional query parm called labelType can be set to any of:
 
 1. ShowWasNow - in which case return a string saying &quot;Was £x.xx, now £y.yyy&quot;.
 2. ShowWasThenNow - in which case return a string saying &quot;Was £x.xx, then £y.yy, now £z.zzz&quot;. If the original price.then2 is not empty use that for the &quot;then&quot; price otherwise use the then1 price. If the then1 price is also empty then don&#39;t show the &quot;then&quot; price.
